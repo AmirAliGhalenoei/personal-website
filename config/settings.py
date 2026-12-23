@@ -140,6 +140,21 @@ MAILERS = {
     },
 }
 
+# ARVAN STORAGE
+STORAGES = {
+    "default": {
+        "BACKEND": "storages.backends.s3.S3Storage",
+    },
+    "staticfiles": {
+        "BACKEND": "django.contrib.staticfiles.storage.StaticFilesStorage",
+    },
+}
+
+AWS_ACCESS_KEY_ID = os.getenv("ARVAN_ACCESS_KEY")
+AWS_SECRET_ACCESS_KEY = os.getenv("ARVAN_SECRET_KEY")
+AWS_S3_ENDPOINT_URL = "https://s3.ir-central1.arvanstorage.ir"
+AWS_STORAGE_BUCKET_NAME = os.getenv("ARVAN_BUKET_NAME")
+AWS_S3_FILE_OVERWRITE = False
 # CORS
 CORS_ALLOW_ALL_ORIGINS = True
 
