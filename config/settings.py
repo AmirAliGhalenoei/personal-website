@@ -45,6 +45,7 @@ INSTALLED_APPS = [
     # project apps
     "accounts.apps.AccountsConfig",
     "portfolio.apps.PortfolioConfig",
+    "panel.apps.PanelConfig",
 
     # included apps
     "corsheaders",
